@@ -1,0 +1,6 @@
+{
+  "name": "SmileCare Dental Clinic",
+  "description": "SmileCare Dental Clinic in Nagpur, Maharashtra — modern preventive, restorative, and cosmetic dental care demo with WhatsApp and phone appointment enquiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
